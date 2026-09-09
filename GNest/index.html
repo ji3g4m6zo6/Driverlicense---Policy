@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Home Assistant Nest 是家庭自用的 Nest 門鈴通知工具，用於按鈴提醒、Telegram 通知及私有事件媒體保存。">
+  <meta name="referrer" content="no-referrer">
+  <title>Home Assistant Nest｜家庭自用門鈴通知</title>
+  <style>
+    :root { color-scheme: light; --ink:#142b3a; --muted:#526571; --blue:#005b87; --line:#dce5eb; --paper:#fff; --bg:#f3f7fa; }
+    * { box-sizing:border-box; }
+    html { font-size:100%; }
+    body { margin:0; color:var(--ink); background:var(--bg); font-family:system-ui,-apple-system,"Segoe UI","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif; line-height:1.8; }
+    a { color:var(--blue); text-underline-offset:.22em; overflow-wrap:anywhere; }
+    a:hover { text-decoration-thickness:2px; }
+    a:focus-visible { outline:3px solid #c16800; outline-offset:5px; border-radius:2px; }
+    .skip { position:absolute; left:1rem; top:-5rem; background:var(--paper); padding:.5rem 1rem; z-index:5; }
+    .skip:focus { top:1rem; }
+    .wrap { width:min(100% - 3rem, 58rem); margin-inline:auto; }
+    header { background:var(--paper); border-top:5px solid var(--blue); border-bottom:1px solid var(--line); }
+    .header-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.8rem 2rem; padding:1.2rem 0; }
+    .brand { color:var(--ink); text-decoration:none; font-weight:750; font-size:1rem; line-height:1.5; }
+    nav { display:flex; flex-wrap:wrap; gap:1.4rem; font-size:.9375rem; }
+    nav a { text-decoration:none; padding:.2rem 0; }
+    nav a[aria-current="page"] { font-weight:700; border-bottom:2px solid var(--blue); }
+    main { padding:3.5rem 0 3rem; }
+    .eyebrow { color:var(--blue); font-size:.875rem; font-weight:750; letter-spacing:.1em; margin:0 0 .8rem; }
+    h1 { font-size:clamp(1.9rem,5vw,2.7rem); line-height:1.25; letter-spacing:-.03em; margin:0 0 1.3rem; overflow-wrap:anywhere; }
+    .intro { max-width:45rem; font-size:1.125rem; margin:0; }
+    .notice { margin:1.8rem 0 2rem; padding:1rem 1.25rem; background:#e6f2f9; border-left:4px solid var(--blue); }
+    .notice p { margin:0; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:1.25rem; margin:2rem 0; }
+    section { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:1.5rem 1.65rem; }
+    h2 { font-size:1.25rem; line-height:1.5; margin:0 0 .75rem; }
+    p { margin:.6rem 0; }
+    ul { margin:.7rem 0 0; padding-left:1.3rem; }
+    li + li { margin-top:.65rem; }
+    .details { border-top:3px solid var(--blue); }
+    .policy-link { display:inline-block; margin:.6rem 0 .3rem; font-weight:700; }
+    footer { color:var(--muted); font-size:.875rem; border-top:1px solid var(--line); padding:1.5rem 0 2rem; }
+    footer p { margin:.3rem 0; }
+    @media(max-width:40rem) { .wrap { width:calc(100% - 2rem); } main { padding-top:2rem; } .grid { grid-template-columns:1fr; } section { padding:1.25rem; } }
+    @media print { body { background:white; } main { padding:1rem 0; } section { break-inside:avoid; } .skip { display:none; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">跳至主要內容</a>
+  <header>
+    <div class="wrap header-row">
+      <a class="brand" href="index.html">Home Assistant Nest</a>
+      <nav aria-label="主要導覽">
+        <a href="index.html" aria-current="page">首頁</a>
+        <a href="privacy.html">隱私權政策</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p class="eyebrow">家庭自用 · 應用程式說明</p>
+    <h1>Home Assistant Nest</h1>
+    <p class="intro">將經授權的 Nest 門鈴按鈴事件轉為 Telegram 通知與家中音箱提示，並保存可取得的事件媒體。</p>
+    <div class="notice">
+      <p>這是家庭自用工具，不向一般公眾提供帳號註冊。本網站僅提供功能與隱私說明，不公開門鈴畫面、事件紀錄或控制介面。</p>
+    </div>
+    <div class="grid">
+      <section aria-labelledby="purpose">
+        <h2 id="purpose">工具的用途</h2>
+        <ul>
+          <li>接收 Google 提供的 Nest 門鈴按鈴事件。</li>
+          <li>向管理者指定的 Telegram 對話傳送通知，並觸發家中音箱提示。</li>
+          <li>當 Google 提供該事件的影片預覽或圖片時，將可用媒體附於通知，並保存至私有物件儲存空間。</li>
+        </ul>
+      </section>
+      <section aria-labelledby="authorization">
+        <h2 id="authorization">為何需要 Google 授權</h2>
+        <p>本工具使用 Google Smart Device Management API 與 Cloud Pub/Sub，取得帳戶持有人同意分享的住宅、裝置資訊及事件資料。</p>
+        <p>授權由 Google 畫面完成；本工具不要求提供 Google 密碼，也不讀取 Gmail、聯絡人、行事曆或雲端硬碟內容。</p>
+      </section>
+    </div>
+    <section class="details" aria-labelledby="privacy">
+      <h2 id="privacy">資料使用與隱私</h2>
+      <p>資料僅用於家庭門鈴提醒、事件媒體保存與服務維護。本工具的門鈴通知僅由按鈴事件觸發；Google Home 裝置本身的錄影設定由帳戶持有人管理。</p>
+      <p>事件媒體僅在 Google 實際提供且系統成功取得時處理；此工具不保證每次按鈴均有影片或圖片。資料依功能由 Google、Telegram、Akamai／Linode 及管理者處理，詳見隱私權政策。</p>
+      <a class="policy-link" href="privacy.html">閱讀完整隱私權政策 →</a>
+      <p>管理者與支援聯絡：<a href="mailto:ji3g4m6zo6@msn.com">ji3g4m6zo6@msn.com</a></p>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <p>Home Assistant Nest · 家庭自用工具</p>
+      <p>本工具由個人獨立管理，並非 Google、Home Assistant、Telegram 或 Akamai／Linode 官方提供或背書的服務。</p>
+      <p><a href="privacy.html">隱私權政策</a> · 最後更新：<time datetime="2026-09-09">2026 年 9 月 9 日</time></p>
+    </div>
+  </footer>
+</body>
+</html>
