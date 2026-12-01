@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《路況儀表板》隱私權政策</title>
+  <style>
+    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f5f5ef; color: #173e35; font-size: 1.0625rem; line-height: 1.8; overflow-wrap: anywhere; }
+    main { max-width: 46rem; margin: 0 auto; padding: clamp(1.15rem, 5vw, 3rem); background: #fff; }
+    h1, h2, h3 { line-height: 1.42; }
+    h1 { margin: 0; font-size: clamp(1.65rem, 5vw, 2.25rem); }
+    h2 { margin: 1.8em 0 .45em; font-size: 1.35rem; }
+    h3 { margin: 1.3em 0 .25em; font-size: 1.1rem; }
+    p { margin: .45em 0 .9em; }
+    .version { color: #50695e; font-size: .9rem; }
+    a { color: #006256; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    footer { border-top: 1px solid #aabbb2; margin-top: 2rem; padding-top: 1rem; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #111915; color: #e4ede7; }
+      main { background: #1c2722; }
+      .version { color: #b9cabe; }
+      a { color: #9fe3cc; }
+    }
+    @media print { body, main { background: white; color: black; } h2, h3 { break-after: avoid; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>《路況儀表板》隱私權政策</h1>
+    <p class="version">第 1.0 版 · <time datetime="2026-12-01">2026 年 12 月 1 日</time>生效</p>
+  </header>
+  <p>《路況儀表板》由個人開發者 Yu Chin Chia 提供，供您查詢台灣國道及快速道路路況。這份政策適用於 iOS、Android App 及其桌面小工具。您可以直接查詢路況，無須提供姓名、電話或電子郵件。本版本未提供廣告。</p>
+
+  <h2>一、使用 App 時，資料如何處理</h2>
+  <h3>收藏道路、查看路段與設定小工具</h3>
+  <p>App 在裝置上保存您的收藏道路、最近選擇、上次查看的路段及部分顯示設定。小工具也會在裝置上保存所選道路、方向或範圍，以及供顯示的路況快取。您可點實心星取消收藏，在系統的小工具設定中調整範圍，也可移除小工具。道路選取另會產生下述使用分析事件。</p>
+  <h3>在地圖上點「我的位置」</h3>
+  <p>您點選這個按鈕時，App 才會向系統請求使用位置。取得的經緯度用於在裝置上標出您所在的位置，並將地圖移至該處。這項功能不會把該座標傳給開發者或 Firebase，也不會在背景記錄行車軌跡。您可拒絕授權，或在裝置的系統設定關閉權限，仍可手動查看道路、車速及可用的攝影機影像。</p>
+  <h3>查路況、更新小工具與觀看影像</h3>
+  <p>App 透過網路下載路網、車速及近期資訊。小工具會讀取裝置上的共享資料，並可依系統安排在 App 關閉時連線更新車速。提供檔案與網路傳遞的服務（包括 Cloudflare）會處理連線 IP、請求時間與所請求的資源，以傳送資料、排查故障及維護服務安全。</p>
+  <p>載入 CCTV 縮圖或播放影像時，裝置會直接向該鏡頭的官方影像服務請求畫面。來源服務會因此接收到連線 IP、請求時間及鏡頭資源等資訊。畫面來自道路攝影機，觀看時無須開放手機相機。開發者利用官方看板公告整理行車提醒，供這項整理使用的內容是公告文字、道路、方向和觀測資料。</p>
+  <h3>使用分析與錯誤診斷</h3>
+  <p>行動 App 正式版使用 Google 提供的 Firebase Analytics（Google Analytics for Firebase）了解哪些道路與功能常被查看。傳送的事件包括開啟的畫面、所選道路代碼，以及在國道路況頁查看的縣市代碼。縣市代碼代表您正在瀏覽的範圍，可以是您尚未抵達的地區。分析服務也會處理 App 執行個體識別碼、裝置與系統資訊、互動時間等資料，並可能依連線 IP 推估概略地區。</p>
+  <p>Firebase Crashlytics 用於診斷當機與執行錯誤。報告可包含 App 和作業系統版本、裝置型號、安裝識別碼、錯誤類型及堆疊紀錄。開發者使用這些報告找出受影響的版本與程式位置。<a href="https://firebase.google.com/support/privacy">Firebase 資料處理說明</a></p>
+  <h3>寫信給開發者</h3>
+  <p>您自願來信詢問、回報問題或行使權利時，開發者會收到您的信箱，以及您寄來的文字或附件，用來回覆、查明問題與辦理請求。回報路況可提供道路、方向及畫面時間；請先遮蔽截圖中無關的個人資訊。</p>
+
+  <h2>二、誰會處理資料、在哪裡處理</h2>
+  <p>開發者在台灣維運服務。Google 為使用分析與故障診斷提供服務，Cloudflare 提供路況資料的網路傳遞，官方影像服務則處理送達其系統的連線；客服來信透過開發者使用的電子郵件服務 Proton 收發。依您與服務設施所在位置，資料可能在台灣、美國或供應商設有相關設施的其他地區傳輸或處理。</p>
+  <p>開發者依前述目的使用資料，於維運、履行法定義務或依法處理爭議所需的範圍內提供必要資料。開發者不出售您的個人資料。若新增使用目的或接收方，將依第六節更新告知。<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare 隱私說明</a> · <a href="https://proton.me/legal/privacy">Proton 隱私說明</a></p>
+
+  <h2>三、資料保存與清除</h2>
+  <p><strong>裝置資料。</strong>收藏會保留到您取消收藏或清除 App 資料；最近選擇隨後續選擇輪替，路況快取隨更新替換。您可依系統提供的方式刪除 App 及其本機資料；裝置備份及還原另受您的系統設定影響。開發者無法從遠端替您刪除本機收藏。</p>
+  <p><strong>分析與診斷。</strong>可連結至個別使用者或事件的分析資料依本 App 的 Google Analytics 資源保留設定處理，標準彙總報表的保存機制另計。依 Firebase 的說明，Crashlytics 的堆疊紀錄、從當機傾印擷取的資料與相關識別碼保留 90 天，之後開始從運作及備份系統移除。<a href="https://support.google.com/analytics/answer/7667196?hl=zh-Hant">Google Analytics 資料保留說明</a> · <a href="https://firebase.google.com/support/privacy">Crashlytics 保存說明</a></p>
+  <p><strong>連線紀錄與來信。</strong>開發者在提供服務、排除故障、處理資安事件或完成來信請求所必要的期間使用相關紀錄。若有法定保存義務或尚待處理的爭議，僅保留相關部分至所需期間屆滿，之後刪除或去識別化。官方影像服務自行管理其連線紀錄。</p>
+
+  <h2>四、您的權利與聯絡方式</h2>
+  <p>您可以向開發者請求查詢、閱覽、取得複製本、補充或更正個人資料，也可依法請求停止蒐集、處理或利用，以及刪除資料。以同意為基礎的處理，您可撤回同意。使用者所在地法律另賦予的權利仍可依法行使。</p>
+  <p>請寄信至 <a href="mailto:jiasapp@protonmail.com">jiasapp@protonmail.com</a>，於主旨註明「路況儀表板個資請求」，並說明要辦理的事項。開發者會以必要且相稱的方式核對身分。本 App 無須具名註冊，僅憑寄件信箱可能無法對應特定安裝或診斷紀錄；開發者會說明可以查找的範圍或請您補充必要資訊。</p>
+  <p>依台灣個人資料保護法，查詢、閱覽或取得複製本的請求，開發者於 15 日內決定是否准許；必要時得再延長最多 15 日。補充、更正、停止或刪除等請求於 30 日內決定，必要時得再延長最多 30 日。延長皆會以書面告知原因。<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;flno=13">個人資料保護法第 13 條</a></p>
+
+  <h2>五、安全與未成年人</h2>
+  <p>開發者以必要的存取權限管理和通訊保護措施維護資料安全。如果您發現疑似外洩或誤用，歡迎透過上述信箱告知。本服務供一般道路使用者查閱；未成年人及其法定代理人可使用同一窗口詢問個資處理方式或行使權利。</p>
+
+  <h2>六、政策更新</h2>
+  <p>本政策適用於使用本服務的人，包含在台灣境外使用者。政策修訂時將標示版本與生效日期。若修訂涉及新增蒐集目的、資料種類或重要權益，開發者將於變更生效前透過 App 或政策頁提供說明；依法需另行取得同意時，會在開始相關處理前辦理。</p>
+  <footer>另請參閱 <a href="tos.html">《路況儀表板》使用者條款</a>。</footer>
+</main>
+</body>
+</html>
